@@ -1,0 +1,5 @@
+export const DIVE_LENGTH = 7;
+export const POINTS_PER_PROMPT = 100;
+export const METRES_PER_POINT = 10;
+export const THEORETICAL_MAX = DIVE_LENGTH * POINTS_PER_PROMPT;
+export const MAX_DEPTH = THEORETICAL_MAX * METRES_PER_POINT;
